@@ -1,0 +1,116 @@
+
+.titulo{
+
+    text-align: center;
+    padding: 70px 10%;
+    background: white;
+
+}
+
+.titulo h1{
+
+    color: var(--color-principal);
+    margin-bottom: 15px;
+
+}
+
+.titulo p{
+
+    color: var(--color-gris);
+
+}
+
+/* ======================================================
+   FORMULARIO
+====================================================== */
+
+.contacto{
+
+    padding: 80px 10%;
+    background: var(--color-fondo);
+
+}
+
+form{
+
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.fila{
+
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+
+}
+
+.campo{
+
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.campo label{
+
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--color-oscuro);
+
+}
+
+.campo input,
+.campo textarea,
+.campo select{
+
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background: white;
+
+}
+
+.campo textarea{
+
+    resize: vertical;
+
+}
+
+form .btn{
+
+    margin-top: 20px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media(max-width:768px){
+
+    .fila{
+
+        flex-direction: column;
+
+    }
+
+    form{
+
+        padding: 25px;
+
+    }
+
+}
